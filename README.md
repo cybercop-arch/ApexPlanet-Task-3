@@ -11,7 +11,6 @@ This repository contains notes, PoCs, mitigation guides and deliverables for the
 - `04_File_Inclusion/` — LFI & RFI notes and safe configs
 - `05_Burp/` — Burp Suite workflows (intercept, Intruder)
 - `06_Headers/` — Security headers checklist & sample Apache config
-- `deliverables/` — Security testing report template, mitigation notes, and video script
 
 > **Ethics & Scope:** This repo is for learning and authorized testing only. Do not use these techniques against systems you don't own or have explicit permission to test.
 
